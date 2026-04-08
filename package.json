@@ -46,7 +46,7 @@
     "framer-motion": "^11.5.6",
     "input-otp": "^1.2.4",
     "js-beautify": "^1.15.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "lucide-react": "^0.453.0",
     "next": "14.2.13",
     "next-sitemap": "^4.2.3",
